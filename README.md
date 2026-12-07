@@ -1,5 +1,6 @@
-# 🚀 ResumeRadar AI
-### AI-Powered Resume Analyzer & Smart Job Matching Platform
+# <p align="center">🚀 ResumeRadar AI</p>
+
+<h3 align="center">AI-Powered Resume Analyzer & Smart Job Matching Platform</h3>
 
 <p align="center">
   <b>Upload Your Resume. Discover Your Next Opportunity.</b>
@@ -7,267 +8,185 @@
 
 <p align="center">
   <a href="https://resumesradar.streamlit.app/">
-    🌐 **Try Live Demo**
+    <strong>🌐 LIVE DEMO — TRY RESUMERADAR AI</strong>
   </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.x-blue?logo=python" alt="Python">
+  <img src="https://img.shields.io/badge/Streamlit-Web%20App-FF4B4B?logo=streamlit" alt="Streamlit">
+  <img src="https://img.shields.io/badge/Google-Gemini%20API-8E75B2?logo=googlegemini" alt="Gemini">
+  <img src="https://img.shields.io/badge/Job%20Search-Multi--API-success" alt="Multi API">
+  <img src="https://img.shields.io/badge/Status-Live-brightgreen" alt="Live">
 </p>
 
 ---
 
-## 🌐 Live Demo
+## 🌐 Live Application
 
-**Try ResumeRadar AI here:**
+**Try the application:** https://resumesradar.streamlit.app/
 
-👉 https://resumesradar.streamlit.app/
-
-No local installation is required to explore the deployed application.
+Explore the application directly in your browser without installing anything locally.
 
 ---
 
-## 📌 About the Project
+## 📖 About ResumeRadar AI
 
-ResumeRadar AI is an AI-powered job discovery and resume matching platform developed using **Python, Streamlit, and Google Gemini API**.
+ResumeRadar AI is an intelligent job discovery and resume matching platform developed using **Python, Streamlit, and Google Gemini API**.
 
-Finding relevant job opportunities can be time-consuming. Job seekers often search across multiple platforms, manually compare job descriptions with their skills, and struggle to identify suitable opportunities.
+Finding the right job is not always easy. Candidates often spend hours searching different job portals, reviewing job descriptions, and comparing their skills with employer requirements.
 
-ResumeRadar AI aims to simplify this process by combining resume analysis, skill extraction, automated job searching, and job matching in one application.
+ResumeRadar AI simplifies this process by combining AI-powered resume analysis and automated job discovery into a single platform.
 
-Users can either upload their resume or directly enter job search keywords. The application analyzes the available information, searches for relevant opportunities through integrated job APIs, and displays matching job listings.
+Users can either upload their resumes or enter job-search keywords manually. The application extracts relevant skills, generates search queries, fetches opportunities from multiple job APIs, and calculates job relevance scores.
 
-### 🎯 Problem It Solves
-
-- Manual job searching takes time.
-- Candidates struggle to identify jobs matching their skills.
-- Searching across multiple job platforms can be inconvenient.
-- Candidates may overlook relevant opportunities.
-- Comparing resume skills with job requirements manually is difficult.
-
-### 💡 Our Solution
-
-ResumeRadar AI provides a centralized interface where users can analyze their resume, discover relevant jobs, and prioritize opportunities according to their skill profiles.
-
----
+**The main objective is to help job seekers discover opportunities that align with their skills and career interests while reducing manual searching.**
 
 ## ✨ Key Features
 
 | Feature | Description |
 |---|---|
-| Resume Upload | Upload PDF, DOCX, or TXT resumes |
-| AI Resume Analysis | Analyze resume content using Gemini API |
-| Skill Extraction | Identify technical skills and relevant keywords |
-| Keyword-Based Search | Search jobs without uploading a resume |
-| Smart Job Matching | Compare job requirements with candidate skills |
-| Multiple Job APIs | Collect opportunities from integrated job providers |
-| Parallel API Fetching | Fetch job data concurrently to improve response time |
-| Duplicate Removal | Remove repeated job listings |
-| Match Score | Calculate job relevance based on available profile information |
-| Job Recommendations | Display relevant job opportunities |
-| Direct Apply Links | Navigate to original job application pages |
-| Export Results | Download job search results in JSON format |
+| 📄 Resume Upload | Upload resumes in PDF, DOCX, and TXT formats |
+| 🤖 AI Resume Analysis | Analyze resume content using Google Gemini API |
+| 🧠 Skill Extraction | Identify technical skills and relevant keywords |
+| 🔍 Keyword-Based Search | Search directly without uploading a resume |
+| 🎯 Smart Job Matching | Compare resume skills with job requirements |
+| 🔗 Multiple Job APIs | Retrieve opportunities from different job providers |
+| ⚡ Parallel Fetching | Fetch job data concurrently using Python threads |
+| ♻️ Duplicate Removal | Remove repeated job listings |
+| 📊 Match Score | Calculate job relevance based on matching logic |
+| 💼 Job Recommendations | Display relevant job opportunities |
+| 🔗 Direct Apply Links | Access original job application pages |
+| 📥 Export Results | Download job search results in JSON format |
+| 🛡️ Fallback Mechanism | Continue basic keyword-based search when Gemini analysis fails |
 
 ---
 
-## ⚙️ How ResumeRadar AI Works
+## ⚙️ How It Works
 
-The application follows a simple workflow:
+ResumeRadar AI supports two job-search methods.
 
-### Step 1: Choose Your Search Method
+### Method 1: Resume-Based Job Search
 
-Users can choose either of the following methods:
+1. Upload your resume in PDF, DOCX, or TXT format.
+2. The application extracts text from the uploaded document.
+3. Gemini API analyzes the extracted resume content.
+4. Relevant skills, technologies, and experience-related information are identified.
+5. Search keywords are generated from the extracted profile.
+6. Multiple job APIs fetch relevant opportunities.
+7. Jobs are processed, deduplicated, and matched against available resume skills.
+8. Relevant job recommendations are displayed.
 
-**Method A — Resume-Based Job Search**
+### Method 2: Keyword-Based Job Search
 
-- Upload a resume in PDF, DOCX, or TXT format.
-- The application extracts the resume text.
-- Gemini API analyzes the resume and identifies relevant skills.
-- Search keywords are generated using the extracted profile.
-
-**Method B — Keyword-Based Job Search**
-
-- Enter a job title, technology, or skill.
-- Add a preferred location.
-- Search directly without uploading a resume.
-
-### Step 2: Resume Processing
-
-The application extracts text from the uploaded document using Python libraries:
-
-- PyPDF — PDF text extraction.
-- python-docx — DOCX text extraction.
-- Python file handling — TXT processing.
-
-The extracted content is prepared for further analysis.
-
-### Step 3: AI-Powered Resume Analysis
-
-Google Gemini API processes the extracted resume information.
-
-It helps identify:
-
-- Technical skills
-- Relevant technologies
-- Education information
-- Experience-related information
-- Professional keywords
-- Suitable job-search terms
-
-### Step 4: Generate Search Keywords
-
-Based on the extracted resume profile, the application generates relevant job-search queries.
-
-For example:
-
-**Resume skills:**
-- Python
-- Django
-- FastAPI
-- PostgreSQL
-- REST API
-
-**Possible search keywords:**
-- Python Developer
-- Django Developer
-- Backend Developer
-- Python API Developer
-
-### Step 5: Fetch Jobs from Multiple APIs
-
-ResumeRadar AI integrates multiple job providers:
-
-- Jobvetta API
-- Jooble API
-- eGig API
-
-The application sends requests to configured providers concurrently using Python's `ThreadPoolExecutor`.
-
-This reduces the need to wait for each API request sequentially.
-
-### Step 6: Process and Match Job Results
-
-After receiving job listings, the application:
-
-1. Normalizes job information into a common structure.
-2. Removes duplicate listings.
-3. Extracts relevant job information.
-4. Compares job requirements with available resume skills.
-5. Calculates a job relevance score.
-6. Organizes the matching opportunities.
-
-### Step 7: Display Job Recommendations
-
-Users can explore the available results, review job descriptions, check locations, and open original application links.
+1. Enter a job title, skill, or technology.
+2. Select your preferred job location.
+3. Start the job search without uploading a resume.
+4. The application fetches matching opportunities through configured job APIs.
+5. Review the available job listings and application links.
 
 ---
 
-## 🔄 Application Architecture
+## 🔄 System Architecture
 
 ```text
-             USER
-               |
-       +-------+--------+
-       |                |
-  Upload Resume     Enter Keywords
-       |                |
-  Extract Text      Search Query
-       |                |
-  Gemini API             |
-       |                |
-  Resume Analysis        |
-       |                |
-  Extract Skills         |
-       |                |
-  Generate Queries      |
-       |                |
-       +-------+--------+
-               |
-        Job Search Engine
-               |
-      +--------+--------+
-      |        |        |
-   Jobvetta  Jooble   eGig
-      |        |        |
-      +--------+--------+
-               |
-       Parallel Fetching
-               |
-        Data Normalization
-               |
-        Remove Duplicates
-               |
-         Job Matching
-               |
-        Calculate Score
-               |
-       Streamlit Dashboard
-               |
-       Job Recommendations
-               |
-         Apply / Export
+                    USER
+                      |
+             +--------+--------+
+             |                 |
+        Upload Resume      Enter Keywords
+             |                 |
+        Extract Text       Search Query
+             |
+        Gemini API
+             |
+       Resume Analysis
+             |
+       Extract Skills
+             |
+      Generate Keywords
+             |
+             +---------+
+                       |
+                Job Search Engine
+                       |
+              +--------+--------+
+              |        |        |
+           Jobvetta  Jooble   eGig
+              |        |        |
+              +--------+--------+
+                       |
+                Parallel Fetching
+                       |
+                Data Normalization
+                       |
+                 Deduplication
+                       |
+                  Job Matching
+                       |
+                 Match Scoring
+                       |
+               Streamlit Dashboard
+                       |
+              Job Recommendations
+                       |
+                 Apply / Export
 ```
 
 ---
 
 ## 🛠️ Technology Stack
 
-| Technology | Purpose |
+| Technology | Implementation |
 |---|---|
-| Python | Core application development |
-| Streamlit | Interactive web application |
+| Python | Core application logic |
+| Streamlit | Frontend and interactive dashboard |
 | Google Gemini API | AI-powered resume analysis |
-| Requests | External API communication |
-| PyPDF | PDF text extraction |
-| python-docx | DOCX text extraction |
+| Requests | HTTP requests and API integration |
+| PyPDF | PDF resume text extraction |
+| python-docx | DOCX document processing |
 | python-dotenv | Environment variable management |
-| Concurrent Futures | Parallel job API requests |
-| JSON | Structured data handling |
+| Concurrent Futures | Parallel API execution |
+| JSON | Structured data processing |
 | Regular Expressions | Text processing and keyword extraction |
 
 ---
 
-## 🔌 API Integrations
+## 🔌 External API Integrations
 
 ### Google Gemini API
-
-Used for:
-- Resume analysis
-- Skill identification
-- Structured profile generation
-- Job-search keyword generation
+Used for intelligent resume analysis, skill identification, and job-search keyword generation.
 
 ### Jobvetta API
-
-Used to retrieve job opportunities based on configured search keywords and location.
+Used to retrieve job opportunities based on search keywords and location.
 
 ### Jooble API
-
-Used to search and retrieve job listings from the Jooble job search service.
+Provides additional job listings through its job-search API.
 
 ### eGig API
+Integrated as another source of job opportunities.
 
-Used as an additional job data source.
-
-**Note:** API availability, quotas, and response formats depend on the respective providers.
-
----
-
-## ⚡ Performance Optimization
-
-Performance is an important part of ResumeRadar AI.
-
-The application uses:
-
-- Concurrent API requests with `ThreadPoolExecutor`.
-- Configurable worker limits.
-- Limited search queries to avoid unnecessary requests.
-- Job result limits to control response size.
-- Duplicate removal to avoid repeated listings.
-- Request timeouts and error handling.
-- Fallback mechanisms for situations where AI analysis is unavailable.
-
-These techniques help improve the application's responsiveness and reliability.
+*Note: API availability, quotas, and response formats depend on the respective service providers.*
 
 ---
 
-## 💻 Run the Project Locally
+## ⚡ Performance & Reliability
+
+ResumeRadar AI uses several techniques to improve search performance and handle API failures.
+
+- **Parallel API Requests:** Uses `ThreadPoolExecutor` to execute independent job API requests concurrently.
+- **Search Optimization:** Limits unnecessary search queries and job results.
+- **Data Normalization:** Converts different API response formats into a consistent structure.
+- **Duplicate Detection:** Removes repeated job listings.
+- **Error Handling:** Handles API failures and network exceptions.
+- **AI Fallback:** Uses Python-based skill extraction and keyword generation when Gemini analysis is unavailable.
+- **Request Timeouts:** Prevents requests from waiting indefinitely.
+
+---
+
+## 💻 Installation & Setup
+
+Follow these steps to run ResumeRadar AI locally.
 
 ### 1. Clone the Repository
 
@@ -275,7 +194,7 @@ These techniques help improve the application's responsiveness and reliability.
 git clone https://github.com/YOUR_USERNAME/ResumeRadar-AI.git
 ```
 
-### 2. Navigate to the Project
+### 2. Open the Project Directory
 
 ```bash
 cd ResumeRadar-AI
@@ -299,19 +218,17 @@ venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-### 5. Configure Environment Variables
+### 5. Configure API Credentials
 
-Create a `.env` file in the root directory:
+Create a `.env` file in the project root directory.
 
 ```env
 GEMINI_API_KEY=your_gemini_api_key
-
 JOBVETTA_API_KEY=your_jobvetta_api_key
-
 JOOBLE_API_KEY=your_jooble_api_key
 ```
 
-Add any additional credentials required by your configured APIs.
+Add any additional credentials required by your configured job providers.
 
 ### 6. Run the Application
 
@@ -319,297 +236,151 @@ Add any additional credentials required by your configured APIs.
 streamlit run app.py
 ```
 
-The application will open in your browser.
+The application will automatically open in your default browser.
 
 ---
 
-## 🔐 Environment & API Security
+## 🔐 Security & Configuration
 
 - Store API keys in `.env` during local development.
-- Never hardcode secret credentials in application code.
+- Use Streamlit Secrets for deployed applications.
+- Never hardcode API credentials in public source code.
 - Add `.env` to `.gitignore`.
-- Configure Streamlit Secrets when deploying.
-- Never upload API credentials to a public GitHub repository.
-- Rotate credentials immediately if they are accidentally exposed.
+- Never commit secret credentials to GitHub.
+- Rotate API keys if they are accidentally exposed.
 
 ---
 
-# 🎤 Interview Questions and Answers
+# 🎤 Project Interview Questions & Answers
 
-The following questions explain the technical concepts used in ResumeRadar AI and help prepare for a project-based technical interview.
+These questions cover the architecture, Python concepts, AI integration, API handling, and implementation decisions behind ResumeRadar AI.
 
-## 1. Project Overview
+### 1. What is ResumeRadar AI?
 
-### Q1. What is ResumeRadar AI?
+ResumeRadar AI is an AI-powered job discovery and resume matching platform built using Python and Streamlit. It analyzes resumes, extracts skills, searches multiple job APIs, and recommends relevant opportunities based on the candidate's profile.
 
-**Answer:**
+### 2. What problem does this project solve?
 
-ResumeRadar AI is an AI-powered resume analysis and job matching application built using Python and Streamlit. It allows users to upload their resumes or search using keywords. The application analyzes resume skills, fetches jobs from multiple APIs, and recommends relevant opportunities based on profile information.
+It reduces the effort required to search for relevant jobs manually. Instead of visiting multiple platforms and comparing job descriptions individually, users can upload their resumes or enter keywords and discover opportunities through one application.
 
-### Q2. Why did you develop this project?
+### 3. Why did you choose Python?
 
-**Answer:**
+Python provides a rich ecosystem for AI integration, document processing, API communication, automation, and data manipulation. It allowed me to develop the complete application efficiently.
 
-I developed this project to solve the problem of manual job searching. Candidates often spend considerable time searching different platforms and comparing job descriptions with their skills. ResumeRadar AI automates parts of this process and helps users discover relevant job opportunities in one place.
+### 4. Why did you use Streamlit?
 
-### Q3. What are the main features of your project?
+Streamlit makes it possible to build interactive web applications using Python without developing a separate frontend using HTML, CSS, and JavaScript.
 
-**Answer:**
+### 5. How does resume text extraction work?
 
-The main features include resume upload, AI-powered resume analysis, skill extraction, keyword-based job search, multiple API integrations, parallel job fetching, duplicate removal, job matching, and downloadable results.
+The application uses PyPDF for PDF documents, python-docx for Word documents, and standard Python file handling for text files.
 
-### Q4. What was your role in developing this project?
+### 6. Why did you integrate Gemini API?
 
-**Answer:**
+Gemini API helps analyze resume content and extract structured information such as technical skills, technologies, and relevant job-search keywords.
 
-I worked on the application development, including the Streamlit interface, resume text extraction, Gemini API integration, external job API integration, parallel processing, job data normalization, matching logic, and deployment.
+### 7. What happens if Gemini API fails?
 
-## 2. Python and Streamlit
+The application uses exception handling and a Python-based fallback mechanism. It can extract recognizable skills using predefined patterns and generate search keywords so that basic job searching can continue.
 
-### Q5. Why did you choose Python?
+### 8. How does keyword generation work?
 
-**Answer:**
+The application identifies relevant skills and combines them into job-role-based search queries. For example, Python, Django, and PostgreSQL can be used to generate queries such as Python Developer and Django Developer.
 
-I chose Python because it provides libraries for document processing, API integration, text analysis, automation, and AI development. Its simple syntax also makes it suitable for rapid application development.
+### 9. Why did you integrate multiple job APIs?
 
-### Q6. Why did you use Streamlit?
+Different providers may return different job opportunities. Integrating multiple sources helps increase job coverage and reduces dependency on a single provider.
 
-**Answer:**
+### 10. What is an API?
 
-Streamlit allows developers to build interactive web applications directly using Python without requiring separate frontend development. It provides components such as file uploaders, buttons, text inputs, tables, and download buttons.
+An API (Application Programming Interface) allows different software applications to communicate and exchange information. My application uses external APIs to retrieve job listings.
 
-### Q7. What is `st.file_uploader()`?
+### 11. What is the difference between GET and POST?
 
-**Answer:**
+GET requests are generally used to retrieve information from a server, while POST requests send information to a server for processing. The application uses the request method required by each provider.
 
-`st.file_uploader()` is a Streamlit function that allows users to upload files through the application interface.
+### 12. What is ThreadPoolExecutor?
 
-Example:
+`ThreadPoolExecutor` is a Python utility from the `concurrent.futures` module. It allows multiple independent tasks to execute concurrently using a pool of threads.
 
-```python
-uploaded_file = st.file_uploader(
-    "Upload Your Resume",
-    type=["pdf", "docx", "txt"]
-)
-```
+### 13. Why did you use parallel processing?
 
-### Q8. What is the purpose of `st.session_state`?
+Job APIs involve network requests, and waiting for each request sequentially can increase response time. Parallel processing allows multiple independent requests to run concurrently, reducing overall waiting time.
 
-**Answer:**
+### 14. How do you handle duplicate jobs?
 
-`st.session_state` stores information across Streamlit reruns during a user's session. It helps preserve search results, user inputs, and other application data.
+The application normalizes job data and checks identifiers or combinations of fields such as job title, company, and location to identify repeated listings.
 
-## 3. Resume Processing and Gemini API
+### 15. How does the job matching system work?
 
-### Q9. How does your application extract text from PDF files?
+The application compares extracted resume skills and keywords with available job information. Its matching logic calculates a relevance score to help users prioritize opportunities.
 
-**Answer:**
+### 16. Is your matching score generated by a trained machine learning model?
 
-The application uses the PyPDF library. It reads the uploaded PDF and extracts text from individual pages.
+No. The current matching score is calculated using the application's implemented matching logic. Gemini is used for resume analysis, but the score should not be presented as a trained ML prediction.
 
-Example:
+### 17. How do you handle API errors?
 
-```python
-from pypdf import PdfReader
+I use request timeouts, exception handling, and provider-specific error handling. If one provider fails, successful results from other providers can still be processed.
 
-reader = PdfReader(uploaded_file)
+### 18. How do you manage API keys?
 
-resume_text = "\n".join(
-    page.extract_text() or ""
-    for page in reader.pages
-)
-```
+I use environment variables through `.env` during local development and Streamlit Secrets in deployment. This prevents sensitive credentials from being exposed in the source code.
 
-### Q10. How do you process DOCX files?
+### 19. How did you deploy the application?
 
-**Answer:**
+I deployed ResumeRadar AI using Streamlit Community Cloud. The source code is maintained in GitHub, and deployment credentials are configured through Streamlit Secrets.
 
-I use the `python-docx` library to read paragraphs from uploaded Word documents and combine their text for further processing.
+### 20. What were the major development challenges?
 
-### Q11. What is Google Gemini API?
+Some challenges included Gemini API quota errors, different API response structures, slow job fetching, duplicate listings, and resume text extraction. I addressed these using fallback mechanisms, parallel requests, data normalization, and error handling.
 
-**Answer:**
+### 21. What improvements would you add in the future?
 
-Google Gemini API provides access to Google's generative AI models. In this project, it is used to analyze resume content and generate structured information such as skills and relevant job-search keywords.
-
-### Q12. How do you integrate Gemini API with Python?
-
-**Answer:**
-
-I use the Google Gen AI Python SDK. The application initializes the client using an API key and sends a prompt containing the extracted resume information to the selected Gemini model.
-
-Example:
-
-```python
-from google import genai
-
-client = genai.Client(
-    api_key="YOUR_API_KEY"
-)
-
-response = client.models.generate_content(
-    model="gemini-2.5-flash",
-    contents="Analyze this resume: ..."
-)
-
-print(response.text)
-```
-
-In the deployed application, API credentials should be loaded from Streamlit Secrets rather than hardcoded.
-
-### Q13. What happens if Gemini API fails?
-
-**Answer:**
-
-Gemini API requests can fail because of quota limits, temporary server errors, or network issues. The application uses error handling and fallback logic where available so that basic keyword-based processing can continue without successful AI analysis.
-
-## 4. API Integration and Parallel Processing
-
-### Q14. What is an API?
-
-**Answer:**
-
-An API, or Application Programming Interface, allows two software systems to communicate with each other. ResumeRadar AI uses external job APIs to retrieve job listings.
-
-### Q15. Why did you integrate multiple job APIs?
-
-**Answer:**
-
-I integrated multiple providers to collect job listings from different sources. This can increase the variety of available opportunities and reduce dependence on a single provider.
-
-### Q16. What is the difference between GET and POST requests?
-
-**Answer:**
-
-- GET is commonly used to retrieve information from a server.
-- POST is commonly used to send data to a server for processing or resource creation.
-
-In my application, the request method depends on the requirements of each job API.
-
-### Q17. What is `ThreadPoolExecutor`?
-
-**Answer:**
-
-`ThreadPoolExecutor` is a Python concurrency utility that executes multiple tasks using a pool of threads. I use it to send requests to different job APIs concurrently instead of waiting for each request to finish sequentially.
-
-Example:
-
-```python
-from concurrent.futures import ThreadPoolExecutor
-
-with ThreadPoolExecutor(max_workers=3) as executor:
-    results = list(
-        executor.map(fetch_jobs, api_urls)
-    )
-```
-
-### Q18. Why is parallel processing useful in this project?
-
-**Answer:**
-
-When multiple APIs are called sequentially, the application waits for each request one by one. Parallel execution allows independent API requests to run concurrently, which can reduce total waiting time.
-
-### Q19. How do you handle duplicate job listings?
-
-**Answer:**
-
-The application normalizes job data and checks unique identifiers or combinations of relevant fields, such as job title, company, and location, to identify duplicate listings.
-
-### Q20. How do you handle API errors?
-
-**Answer:**
-
-I use exception handling, request timeouts, and provider-specific error handling. If one API fails, the application can continue processing successful responses from other providers instead of failing the entire search.
-
-## 5. Job Matching and Deployment
-
-### Q21. How does your job matching system work?
-
-**Answer:**
-
-The application compares extracted resume skills and keywords with the available job information. It calculates a relevance score using the matching logic implemented in the application. This helps users prioritize jobs that appear more relevant to their profiles.
-
-### Q22. Is your job match score a machine learning prediction?
-
-**Answer:**
-
-The score is based on the matching logic implemented in the application. Gemini is used for AI-based resume analysis, but the match score should not be described as a trained machine learning prediction unless a trained model is actually implemented.
-
-### Q23. How did you deploy this project?
-
-**Answer:**
-
-I deployed the application using Streamlit Community Cloud. The source code is maintained in GitHub, and API credentials are configured through Streamlit Secrets.
-
-### Q24. How do you secure API keys?
-
-**Answer:**
-
-I use environment variables through `.env` for local development and Streamlit Secrets for deployment. I avoid storing credentials directly in source code or committing them to GitHub.
-
-### Q25. What challenges did you face while developing this project?
-
-**Answer:**
-
-Some major challenges included:
-- Gemini API quota and temporary server errors.
-- Different response structures from multiple job APIs.
-- Reducing job-fetching time.
-- Handling duplicate job listings.
-- Extracting text from different resume formats.
-- Managing missing or invalid API responses.
-
-I addressed these issues using error handling, parallel execution, data normalization, and fallback processing.
-
-### Q26. What improvements would you like to make in the future?
-
-**Answer:**
-
-I would like to add semantic job matching, advanced filters, saved jobs, application tracking, salary-based filtering, improved resume feedback, and additional job provider integrations.
+I would like to implement semantic resume-to-job matching, advanced job filters, saved jobs, application tracking, personalized recommendations, and additional job API integrations.
 
 ---
 
 ## 🚀 Future Enhancements
 
-- Semantic resume-to-job matching.
-- Advanced job filtering by salary, experience, and location.
+- Semantic matching using embeddings.
+- Advanced filters for salary, location, and experience.
 - Personalized job recommendations.
-- Saved jobs and application tracking.
-- Resume improvement suggestions.
-- Additional job API integrations.
+- Save and bookmark job opportunities.
+- Job application tracking dashboard.
+- AI-powered resume improvement suggestions.
+- Additional job provider integrations.
 - Job alerts and notifications.
-- Improved AI response caching and performance.
 
 ---
 
 ## ⚠️ Limitations
 
 - Job availability depends on external API providers.
-- API quotas and network issues can affect search results.
-- Resume extraction may not work perfectly with scanned or image-based PDFs.
-- AI-generated resume analysis may occasionally contain inaccurate information.
-- Match scores are estimates based on implemented matching logic, not guarantees of selection or employment.
-- Some job listings may be outdated or duplicated despite filtering.
+- API quotas and network issues can affect results.
+- Scanned PDFs may require OCR for text extraction.
+- AI-generated resume analysis may occasionally contain inaccuracies.
+- Match scores are estimates and do not guarantee job selection.
+- Some external job listings may be outdated or duplicated.
 
 ---
 
-## 👨‍💻 Author
+## 👨‍💻 Developed By
 
 **Vinay Maurya**
 
-GitHub: [@vinne01](https://github.com/vinne01)
-
----
-
-## 🌐 Try ResumeRadar AI
-
-**Ready to discover relevant job opportunities?**
-
-👉 **Live Application:** https://resumesradar.streamlit.app/
+- GitHub: [@vinne01](https://github.com/vinne01)
 
 ---
 
 <p align="center">
-  <b>ResumeRadar AI</b><br>
-  Upload Your Resume. Discover Your Next Opportunity.
+  <h3 align="center">🚀 ResumeRadar AI</h3>
+  <p align="center">
+    Upload Your Resume. Discover Your Next Opportunity.
+  </p>
+  <p align="center">
+    <a href="https://resumesradar.streamlit.app/">
+      <strong>Explore Live Application →</strong>
+    </a>
+  </p>
 </p>
