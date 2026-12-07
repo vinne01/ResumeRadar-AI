@@ -1,0 +1,16 @@
+# streamlit
+# google-genai
+# PyPDF2
+# numpy
+# faiss-cpu
+# python-dotenv
+streamlit
+google-genai
+python-dotenv
+requests
+numpy
+pandas
+pypdf
+python-docx
+
+
